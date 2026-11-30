@@ -18,7 +18,7 @@
 
 | ツール名 | 概要 |
 |---------|------|
-| [臨床疑問の構造化支援](prompts/1-question/Clinical%20question%20structuring%20prompt.md) | 臨床疑問を PICO・PECO などに構造化し、関連する systematic review を PubMed で探す（EBM のステップ1〜2）。無料版で可 |
+| [臨床疑問の構造化支援](prompts/1-question/Clinical%20question%20structuring%20prompt.md) | 臨床疑問を PICO・PECO などに構造化し、関連する systematic review を PubMed で探す（EBM のステップ1〜2）。無料版で可。[英語版](prompts/1-question/Clinical%20question%20structuring%20prompt%20%28English%29.md)あり |
 | [医学教育研究ギャップの言語化支援](prompts/1-question/MedEd%20research%20gap%20prompt.md) | 臨床現場のもやもやから、既存レビューをもとに研究の新規性を4文で言語化する。無料版で可 |
 
 ### 2. 文献を探す（[prompts/2-search/](prompts/2-search/)）
