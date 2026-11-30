@@ -12,6 +12,7 @@ EBM のステップ1（臨床疑問の構造化）からステップ2（文献�
 
 - **使用方法**:
   - [Clinical question structuring prompt.md](Clinical%20question%20structuring%20prompt.md) のプロンプト本文をコピーし、Gemini や ChatGPT（無料版で可）の新しいチャットに貼って送信する
+  - 英語版: [Clinical question structuring prompt (English).md](Clinical%20question%20structuring%20prompt%20%28English%29.md)（中身は日本語版と同じ。英語圏の読者に紹介するとき用）
   - API キーやアカウントの有料登録は不要
   - AI が示した文献は、リンクを開いて実在を確かめてから使う
 
